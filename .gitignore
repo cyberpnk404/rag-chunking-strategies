@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.pdf
+*.pkl
+*.db
+chroma_langchain_db/
+outputs/*.json

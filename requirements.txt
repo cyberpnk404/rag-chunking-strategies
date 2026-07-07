@@ -1,0 +1,8 @@
+PyMuPDF
+tqdm
+nltk
+numpy
+pandas
+scikit-learn
+sentence-transformers
+transformers
